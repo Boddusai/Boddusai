@@ -84,15 +84,11 @@ Online shop application with customer and admin dashboards and product managemen
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/Boddusai?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-My%20Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories"/>
-  </a>
-  <a href="https://github.com/Boddusai?tab=contributions">
-    <img src="https://img.shields.io/badge/View-Contributions-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View contributions"/>
-  </a>
+  <img src="https://github-stats-extended.vercel.app/api?username=Boddusai&show_icons=true&theme=tokyonight" height="165" alt="GitHub statistics"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Boddusai&layout=compact&theme=tokyonight" height="165" alt="Top languages"/>
 </p>
 
 ---
